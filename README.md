@@ -25,12 +25,11 @@
 
 ```text
 🔥 Editors: 
-PyCharm                  1 hr 14 mins        █████████████████████░░░░   84.43 % 
-Vim                      12 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.92 % 
-Sublime Text             1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.65 % 
+PyCharm                  54 mins             ████████████████████░░░░░   81.93 % 
+Vim                      12 mins             █████░░░░░░░░░░░░░░░░░░░░   18.07 % 
 
 💻 Operating System: 
-Linux                    1 hr 27 mins        █████████████████████████   100.00 % 
+Linux                    1 hr 6 mins         █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -40,5 +39,5 @@ No AI Coding Activity Tracked This Week
 ```
 
 
- Last Updated on 06/12/2026 05:32:54 UTC
+ Last Updated on 07/12/2026 05:55:23 UTC
 <!--END_SECTION:waka-->
