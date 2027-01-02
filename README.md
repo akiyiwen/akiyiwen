@@ -3,11 +3,11 @@
 [![Harlok's wakatime stats](https://github-stats-extended.vercel.app/api/wakatime?username=akiyiwen&theme=dracula&layout=compact&langs_count=10&hide=other,html,css,text,json,markdown,jupyter)](https://github.com/stats-organization/github-stats-extended)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C603%20hrs%2038%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C604%20hrs%209%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-14%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-3-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -25,11 +25,12 @@
 
 ```text
 🔥 Editors: 
-PyCharm                  1 hr 54 mins        ███████████████░░░░░░░░░░   59.40 % 
-WebStorm                 1 hr 18 mins        ██████████░░░░░░░░░░░░░░░   40.60 % 
+PyCharm                  1 hr 28 mins        ███████████░░░░░░░░░░░░░░   44.76 % 
+WebStorm                 1 hr 18 mins        ██████████░░░░░░░░░░░░░░░   39.43 % 
+Sublime Text             31 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.81 % 
 
 💻 Operating System: 
-Linux                    3 hrs 12 mins       █████████████████████████   100.00 % 
+Linux                    3 hrs 18 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -39,5 +40,5 @@ No AI Coding Activity Tracked This Week
 ```
 
 
- Last Updated on 01/01/2027 05:07:30 UTC
+ Last Updated on 02/01/2027 04:39:53 UTC
 <!--END_SECTION:waka-->
